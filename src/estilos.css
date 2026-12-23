@@ -1,0 +1,58 @@
+:root { color-scheme: light; --tipografia-familia: 'Montserrat Variable', Montserrat, sans-serif; }
+body { overflow-x: clip; }
+.caja { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.encabezado-mapa { background: #2b1375; color: #fff; padding: 36px 0; }
+.encabezado-mapa h1 { color: #fff; font-size: clamp(30px, 5vw, 48px); line-height: 1.08; margin: 0 0 12px; max-width: 18em; text-wrap: balance; }
+.encabezado-mapa p { color: #fff; font-size: 18px; margin: 0; max-width: 42em; }
+b { font-weight: 700; }
+main h2 { font-size: 24px; margin: 0 0 12px; }
+main h3 { font-size: 19px; margin: 0 0 8px; }
+.tablero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px; padding: 28px 0; }
+.sisdai-mapa.mapa-sinaloa .contenedor-vis-paneles, .sisdai-mapa.mapa-sinaloa .contenido-vis { height: 520px; min-height: 0; }
+.leyenda { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; margin: 12px 0; padding: 0; font-size: 14px; }
+.leyenda li { display: flex; align-items: center; gap: 8px; margin: 0; }
+.leyenda i { width: 22px; height: 14px; border: 1px solid #6e6380; }
+.ficha { background: var(--fondo-acento); padding: 16px; min-height: 104px; }
+.ficha h2 { font-size: 21px; margin: 0 0 4px; } .ficha p { margin: 0; }
+.lista { list-style: none; margin: 0; padding: 0; }
+.lista li { margin: 0; padding: 0; }
+.lista button { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 4.5em; gap: 10px; align-items: center; width: 100%; min-height: 34px; padding: 2px 8px; border: 0; border-radius: 4px; background: none; color: var(--texto-primario); font-size: 15px; font-weight: 400; text-align: left; cursor: pointer; }
+.lista button:hover { background: var(--fondo-acento); }
+.lista button[aria-pressed='true'] { background: var(--color-secundario-4); color: #141414; }
+.lista b { text-align: right; font-variant-numeric: tabular-nums; }
+.barra { height: 12px; background: #f1eff5; } .barra i { display: block; height: 100%; outline: 1px solid #6e6380; }
+.actividades { border-top: 1px solid #dbd0fb; padding: 28px 0; }
+.actividades article { max-width: 760px; padding: 20px 0; }
+.actividades article + article { border-top: 1px solid #ddd; }
+.fila { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin: 10px 0; }
+.actividades label { display: block; margin: 14px 0 6px; }
+.actividades input, .actividades select { font-size: 16px; min-height: 44px; }
+#calculo { width: 8em; } .actividades textarea { width: 100%; font-size: 16px; }
+.aviso { color: #141414; background: #fff7e3; padding: 10px 14px; margin: 10px 0; } .aviso.bien { background: #e7fbf1; }
+.fuente { border-top: 1px solid #dbd0fb; padding: 24px 0 48px; font-size: 15px; } .fuente p { max-width: 760px; }
+@media (max-width: 800px) {
+  .tablero { grid-template-columns: minmax(0, 1fr); }
+  .sisdai-mapa.mapa-sinaloa .contenedor-vis-paneles, .sisdai-mapa.mapa-sinaloa .contenido-vis { height: 420px; }
+  .lista button { min-height: 44px; }
+}
+/* El mapa ocupa todo el ancho: aquí no se usan los paneles laterales de Sisdai. */
+.sisdai-mapa.mapa-sinaloa .contenedor-vis-paneles { grid-template-columns: minmax(0, 1fr); grid-template-rows: 100%; padding: 0; max-height: none; }
+.sisdai-mapa.mapa-sinaloa .contenido-vis { grid-column: 1; grid-row: 1; }
+.indicadores { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 24px; }
+.detalle { margin: 12px 0 0; max-width: none; } .tablero { padding-top: 16px; }
+.escuela { border-top: 1px solid #dbd0fb; padding: 28px 0; }
+.escuela > p { max-width: 760px; }
+.paneles { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 48px; }
+.paneles h3 { margin: 16px 0 8px; } .grupo > p:first-child { margin: 12px 0 2px; font-weight: 600; }
+.dato { display: grid; grid-template-columns: 8em minmax(0, 1fr) 5em; gap: 10px; align-items: center; margin: 4px 0; font-size: 15px; }
+.dato b { text-align: right; font-variant-numeric: tabular-nums; }
+.nota { font-size: 14px; }
+@media (max-width: 800px) { .paneles { grid-template-columns: minmax(0, 1fr); } }
+.actividades .opcion { display: flex; align-items: center; gap: 10px; }
+.actividades .opcion input { position: static; opacity: 1; appearance: auto; width: 20px; height: 20px; min-height: 0; margin: 0; flex: none; }
+.autor { background: #2b1375; padding: 28px 0 36px; }
+.autor h2 { color: #fff; font-size: 20px; margin: 0 0 8px; }
+.autor p { color: #fff; margin: 0 0 4px; overflow-wrap: anywhere; }
+.autor a, .autor a:visited, .autor a:hover { color: #fff; text-decoration: underline; }
+.encabezado-mapa .subtitulo { font-size: 20px; margin-bottom: 12px; }
+.autores { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px 48px; }

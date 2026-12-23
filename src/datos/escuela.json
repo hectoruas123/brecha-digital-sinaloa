@@ -1,0 +1,33 @@
+{
+  "abandono": {
+    "ciclo": "2024-2025",
+    "fuente": "SEP, Principales cifras del Sistema Educativo Nacional 2025-2026",
+    "url": "https://planeacion.sep.gob.mx/Doc/estadistica_e_indicadores/principales_cifras/principales_cifras_2025_2026_bolsillo.pdf",
+    "niveles": [
+      { "nivel": "Secundaria", "sinaloa": 3.0, "pais": 2.7 },
+      { "nivel": "Preparatoria", "sinaloa": 9.5, "pais": 9.3 },
+      { "nivel": "Universidad", "sinaloa": 13.7, "pais": 5.1 }
+    ]
+  },
+  "reprobacion": {
+    "ciclo": "2022-2023",
+    "fuente": "SEP, Indicadores educativos de Sinaloa, modalidad escolarizada, septiembre de 2024",
+    "url": "https://ceieg.sinaloa.gob.mx/documentos/PEM/Indicadores_educativos_Sinaloa_2024.pdf",
+    "niveles": [
+      { "nivel": "Secundaria", "sinaloa": 4.7 },
+      { "nivel": "Preparatoria", "sinaloa": 15.9 }
+    ]
+  },
+  "ingreso": {
+    "anio": 2024,
+    "fuente": "INEGI, ENIGH 2024, Sinaloa",
+    "url": "https://www.inegi.org.mx/contenidos/programas/enigh/nc/2024/doc/enigh2024_ns_presentacion_resultados_sin.pdf",
+    "niveles": [
+      { "nivel": "Hasta primaria", "pesos": 20026 },
+      { "nivel": "Secundaria", "pesos": 25513 },
+      { "nivel": "Preparatoria", "pesos": 29795 },
+      { "nivel": "Profesional", "pesos": 46487 },
+      { "nivel": "Posgrado", "pesos": 80973 }
+    ]
+  }
+}

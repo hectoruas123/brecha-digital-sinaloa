@@ -1,0 +1,29 @@
+{
+  "name": "brecha-digital-sinaloa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Brecha digital y trayectoria escolar en Sinaloa: mapa web educativo",
+  "author": "Héctor Luis López López",
+  "contributors": [
+    "Cielo Estrella Meza González"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@centrogeomx/sisdai-componentes": "^4.14.1",
+    "@centrogeomx/sisdai-css": "^1.10.2",
+    "@centrogeomx/sisdai-mapas": "^2.5.0",
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "sass": "^1.109.0"
+  }
+}
