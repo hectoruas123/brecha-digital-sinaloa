@@ -6,7 +6,9 @@ Mapa interactivo con datos oficiales sobre conectividad y educación en Sinaloa,
 
 ## Cómo usarlo
 
-Descarga [docs/index.html](docs/index.html) y ábrelo con doble clic. No necesita instalación ni conexión a internet. Las respuestas de los estudiantes no se envían a ningún servidor.
+**[Abrir el mapa en línea](https://hectoruas123.github.io/brecha-digital-sinaloa/)**
+
+También puedes descargar [docs/index.html](docs/index.html) y abrirlo con doble clic, sin instalación ni conexión a internet. Las respuestas de los estudiantes no se envían a ningún servidor.
 
 ## Qué muestra
 
