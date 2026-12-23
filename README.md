@@ -26,15 +26,16 @@ Este es un prototipo educativo. No es un sitio oficial de INEGI, la SEP ni la Se
 
 ## Cómo modificarlo
 
-Se necesita [Node.js](https://nodejs.org) 22.
+El código fuente está en la carpeta [codigo](codigo). Se necesita [Node.js](https://nodejs.org) 22.
 
 ```bash
+cd codigo
 npm install
 npm run dev
 npm run build
 ```
 
-`npm run build` genera `dist/index.html`. Para actualizar la versión publicada, copia ese archivo a `docs/index.html`.
+`npm run build` genera `codigo/dist/index.html`. Para actualizar la versión publicada, copia ese archivo a `docs/index.html`.
 
 ## Autores
 
