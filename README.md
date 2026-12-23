@@ -35,7 +35,7 @@ npm run dev
 npm run build
 ```
 
-`npm run build` genera `codigo/dist/index.html`. Para actualizar la versión publicada, copia ese archivo a `docs/index.html`.
+`npm run build` genera `codigo/dist/index.html`. Para actualizar la versión publicada, copia ese archivo a `index.html` y a `docs/index.html`.
 
 ## Autores
 
